@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Quiz App</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="app">
+
+    <!-- Start screen -->
+    <section id="startScreen" class="screen">
+      <h1 class="title">JS Quiz Challenge</h1>
+      <p class="subtitle">10 questions on general knowledge. Pick the best answer for each.</p>
+      <button id="startBtn" class="btn btn--primary" type="button">Start Quiz</button>
+    </section>
+
+    <!-- Quiz screen -->
+    <section id="quizScreen" class="screen" hidden>
+      <div class="quiz__meta">
+        <span id="questionCount" class="quiz__count"></span>
+        <span id="scoreLive" class="quiz__score"></span>
+      </div>
+
+      <div class="progress">
+        <div id="progressBar" class="progress__bar"></div>
+      </div>
+
+      <h2 id="questionText" class="question"></h2>
+
+      <div id="answers" class="answers"></div>
+
+      <button id="nextBtn" class="btn btn--primary" type="button" disabled>Next</button>
+    </section>
+
+    <!-- Result screen -->
+    <section id="resultScreen" class="screen" hidden>
+      <h1 class="title">Quiz Complete!</h1>
+      <p id="scoreSummary" class="score-summary"></p>
+      <p id="scoreMessage" class="score-message"></p>
+      <button id="restartBtn" class="btn btn--primary" type="button">Play Again</button>
+    </section>
+
+  </main>
+
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
